@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL: PASS 16/16 rows and all 16 combinations,,NOT RUN,
+T02,Missing or empty input,REJECTED: line 2: input_a is missing,,NOT RUN,
+T03,Constraint violation,REJECTED: line 2: enable is not 0 or 1,,NOT RUN,
+T04,Clock and reset timing,TIMING: PASS,,NOT RUN,
+T05,Wrong output is detected,NORMAL: FAIL rows=16 errors=1 seen=ffff,,NOT RUN,
